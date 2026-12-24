@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Giáng Sinh An Lành</title>
+  <meta name="description"
+    content="Cây thông Giáng sinh 3D rực rỡ ánh đèn vàng với những hộp quà mù bí mật đầy lời chúc ấm áp." />
+  <meta name="theme-color" content="#081424" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&display=swap"
+    rel="stylesheet" />
+  <style>
+    html,
+    body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      background: #071222;
+      overflow: hidden
+    }
+
+    .app-loader {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: grid;
+      place-items: center;
+      background: radial-gradient(circle at 50% 42%, #10253f 0%, #071222 72%);
+      transition: opacity .55s ease, visibility .55s ease
+    }
+
+    .app-loader.is-done {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none
+    }
+
+    .loader-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      text-align: center;
+      padding: 24px
+    }
+
+    .loader-icon {
+      width: 54px;
+      height: 54px;
+      filter: drop-shadow(0 0 18px rgba(255, 216, 120, .38));
+      animation: loaderFloat 2.4s ease-in-out infinite
+    }
+
+    .loader-bar {
+      width: 148px;
+      height: 3px;
+      border-radius: 99px;
+      background: rgba(255, 240, 204, .14);
+      overflow: hidden
+    }
+
+    .loader-bar-fill {
+      width: 42%;
+      height: 100%;
+      border-radius: 99px;
+      background: linear-gradient(90deg, #e4a945, #ffe69c, #e4a945);
+      animation: loaderSlide 1.3s ease-in-out infinite
+    }
+
+    .loader-text {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      font-size: 13px;
+      letter-spacing: .02em;
+      color: rgba(248, 236, 214, .76)
+    }
+
+    @keyframes loaderFloat {
+
+      0%,
+      100% {
+        transform: translateY(0)
+      }
+
+      50% {
+        transform: translateY(-4px)
+      }
+    }
+
+    @keyframes loaderSlide {
+      0% {
+        transform: translateX(-110%)
+      }
+
+      100% {
+        transform: translateX(260%)
+      }
+    }
+
+    .arrival-gate {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Instant Seamless Preloader -->
+  <div id="app-loader" class="app-loader" role="status" aria-live="polite">
+    <div class="loader-inner">
+      <svg class="loader-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <rect x="28" y="49" width="8" height="8" rx="1.8" fill="#7c4b30" />
+        <polygon points="32,16 14,49 50,49" fill="#17593d" />
+        <polygon points="32,14 17,39 47,39" fill="#1f704e" />
+        <polygon points="32,13 21,29 43,29" fill="#2a8660" />
+        <circle cx="28" cy="25" r="2.2" fill="#ffe48c" />
+        <circle cx="36" cy="28" r="2" fill="#e04356" />
+        <circle cx="24" cy="36" r="2.2" fill="#ffe48c" />
+        <circle cx="33" cy="35" r="2.3" fill="#ffd266" />
+        <circle cx="40" cy="37" r="2.1" fill="#ffe48c" />
+        <circle cx="30" cy="44" r="2.4" fill="#ffe48c" />
+        <polygon points="32,5 34.1,10.2 39.7,10.6 35.4,14.2 36.8,19.6 32,16.6 27.2,19.6 28.6,14.2 24.3,10.6 29.9,10.2"
+          fill="#ffe494" />
+      </svg>
+      <div class="loader-bar">
+        <div class="loader-bar-fill"></div>
+      </div>
+      <div class="loader-text">Đang chuẩn bị cây thông Giáng sinh...</div>
+    </div>
+  </div>
+
+  <!-- Fullscreen 3D Christmas Scene -->
+  <canvas id="scene-canvas" aria-label="Cây thông Giáng sinh 3D với những hộp quà mù"></canvas>
+
+  <!-- Cozy Hearth Bottom Warm Glow Overlay -->
+  <div id="hearth-glow" class="hearth-glow is-active" aria-hidden="true"></div>
+
+  <!-- ==================== STEP 1: ARRIVAL GATE ==================== -->
+  <section id="arrival-gate" class="arrival-gate" role="dialog" aria-modal="true">
+    <div class="arrival-card">
+      <div class="arrival-badge">Đêm Giáng Sinh 2026</div>
+      <h1 id="arrival-title" class="arrival-title">
+        Giáng Sinh An Lành
+      </h1>
+      <p id="arrival-subtitle" class="arrival-subtitle">
+        Trên cây thông có rất nhiều hộp quà mù sắc màu đang chờ bạn. Thắp sáng cây thông rồi chạm bất kỳ hộp nào để khám
+        phá bất ngờ bên trong nhé!
+      </p>
+
+      <div class="arrival-actions">
+        <button id="btn-enter-tree" class="btn-primary-gold" type="button">
+          <span>Thắp sáng cây thông</span>
+        </button>
+        <button id="btn-enter-silent" class="btn-ghost-subtle" type="button">
+          Vào không bật nhạc
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MAIN HUD ==================== -->
+  <header id="hud-top" class="hud-top is-hidden">
+    <div class="brand-block">
+      <h2 id="hud-site-title" class="brand-title">Giáng Sinh An Lành</h2>
+      <p id="hud-sender-subtitle" class="brand-subtitle">Chạm bất kỳ hộp quà mù nào trên cây để mở</p>
+    </div>
+
+    <div class="hud-controls">
+      <div id="opened-counter" class="hud-pill is-counter" title="Số hộp quà bí mật bạn đã mở">
+        <span>🎁</span>
+        <span id="opened-counter-text">0/14</span>
+      </div>
+
+      <button id="btn-playlist-toggle" class="hud-pill" type="button" title="Danh sách nhạc Noel vui nhộn">
+        <span class="pill-icon">♪</span>
+        <span id="track-label" class="pill-label">We Wish You a Merry Christmas</span>
+      </button>
+
+      <button id="btn-mute-toggle" class="hud-pill icon-only" type="button" title="Bật / tắt âm thanh"
+        aria-label="Bật tắt âm thanh">
+        <span id="mute-icon">🔊</span>
+      </button>
+
+      <button id="btn-hearth-toggle" class="hud-pill icon-only is-active" type="button"
+        title="Bật / tắt ánh lò sưởi ấm áp" aria-label="Ánh lò sưởi">
+        <span>🕯️</span>
+      </button>
+
+      <button id="btn-share-copy" class="hud-pill" type="button" title="Sao chép link gửi cho bạn bè">
+        <span class="pill-icon">🔗</span>
+        <span class="pill-label">Gửi bạn bè</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Cheerful Christmas Playlist Popover -->
+  <div id="playlist-popover" class="playlist-popover is-hidden" role="dialog" aria-label="Danh sách nhạc Noel">
+    <div class="playlist-head">
+      <span class="playlist-title">Nhạc Noel Vui Nhộn</span>
+      <button id="btn-playlist-next" class="playlist-next-btn" type="button">Chuyển bài →</button>
+    </div>
+    <div id="playlist-list" class="playlist-list"></div>
+  </div>
+
+  <!-- Clean Minimal Bottom Bar (Blind-Box Hint + Random Surprise Button) -->
+  <footer id="hud-bottom" class="hud-bottom is-hidden">
+    <div class="bottom-bar-inner">
+      <span class="dock-hint">Xoay cây thông · Chạm bất kỳ hộp quà nào để mở · Chạm ngôi sao trên đỉnh</span>
+      <button id="btn-random-box" class="btn-random-box" type="button">
+        <span>Mở ngẫu nhiên 1 hộp</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- ==================== WARM 3D FLIP GREETING CARD ==================== -->
+  <section id="card-overlay" class="modal-backdrop is-hidden" role="dialog" aria-modal="true"
+    aria-labelledby="card-recipient-name">
+    <div class="card-stage">
+      <div id="card-flipper" class="card-flipper">
+        <!-- FRONT FACE: POLAROID + HEARTFELT WISH -->
+        <article class="stationery-face stationery-front">
+          <button id="btn-card-close-front" class="card-close-icon" type="button" aria-label="Đóng thiệp">
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M2.5 2.5L11.5 11.5M11.5 2.5L2.5 11.5" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" />
+            </svg>
+          </button>
+          <div class="stationery-inner">
+            <div id="card-kicker-front" class="card-kicker">MERRY CHRISTMAS 2026</div>
+
+            <figure class="polaroid-frame">
+              <div class="washi-tape" aria-hidden="true"></div>
+              <div class="polaroid-media">
+                <img id="card-photo-img" class="polaroid-img is-hidden" alt="Ảnh kỷ niệm Giáng sinh" />
+                <canvas id="card-photo-canvas" class="polaroid-canvas" width="520" height="310"></canvas>
+              </div>
+              <figcaption id="card-photo-caption" class="polaroid-caption">
+                Ấm áp như ly cacao giữa đêm đông
+              </figcaption>
+            </figure>
+
+            <h3 id="card-recipient-name" class="card-greeting">Gửi người mở trúng hộp quà này,</h3>
+            <p id="card-subtitle" class="card-nickname"></p>
+
+            <div id="card-wish-body" class="card-wish-body"></div>
+
+            <!-- Optional Voice Note Player -->
+            <div id="voice-player" class="voice-player is-hidden">
+              <button id="btn-voice-toggle" class="voice-play-btn" type="button">▶</button>
+              <div class="voice-meta">
+                <span class="voice-label">Lời chúc ghi âm gửi tặng bạn</span>
+                <div class="voice-bar">
+                  <div id="voice-bar-fill" class="voice-bar-fill"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-signature-row">
+              <span id="card-signature" class="card-signature">From - Kienct.dev2001</span>
+            </div>
+
+            <div class="card-face-actions">
+              <button id="btn-flip-to-back" class="btn-card-accent" type="button">
+                <span>🎁</span>
+                <span>Lật thiệp xem quà bí mật đính kèm</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- BACK FACE: VINTAGE VOUCHER + SECRET P.S. -->
+        <article class="stationery-face stationery-back">
+          <button id="btn-card-close-back" class="card-close-icon" type="button" aria-label="Đóng thiệp">
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M2.5 2.5L11.5 11.5M11.5 2.5L2.5 11.5" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" />
+            </svg>
+          </button>
+          <div class="stationery-inner">
+            <div class="card-kicker">MÓN QUÀ BÍ MẬT ĐÍNH KÈM</div>
+            <h3 class="back-heading">Phiếu Quà Tặng Đặc Quyền</h3>
+
+            <div class="voucher-ticket">
+              <div class="voucher-ribbon-top">MYSTERY VOUCHER • NOEL 2026</div>
+              <div id="voucher-title" class="voucher-title">01 Ly Cacao Nóng</div>
+              <p id="voucher-detail" class="voucher-detail">
+                Chụp lại phiếu này để đổi ngay món quà ấm áp từ chủ thớt!
+              </p>
+              <div class="voucher-divider"></div>
+              <div class="voucher-meta-row">
+                <span>Mã: <strong id="voucher-code">NOEL-2026</strong></span>
+                <span id="voucher-expiry">Không giới hạn</span>
+              </div>
+            </div>
+
+            <div id="card-ps-box" class="ps-box">
+              <span class="ps-label">Lời nhắn nho nhỏ:</span>
+              <p id="card-ps-text" class="ps-text"></p>
+            </div>
+
+            <div class="card-face-actions">
+              <button id="btn-flip-to-front" class="btn-card-outline" type="button">
+                <span>↩</span>
+                <span>Xem lại mặt trước lời chúc</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Clean Single Action Below Card -->
+      <div class="card-bottom-bar">
+        <button id="btn-save-card" class="btn-warm-action" type="button">
+          <span>📸</span>
+          <span>Lưu ảnh kỷ niệm</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Toast Notification Banner -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

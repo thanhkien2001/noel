@@ -1,0 +1,19 @@
+{
+  "name": "noel-gift-tree-3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Web 3D cây thông Giáng sinh treo quà và lời chúc ấm áp cho bạn bè",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && npx wrangler deploy"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "siteTitle": "Giáng Sinh An Lành",
+  "senderName": "Kienct.dev2001",
+  "senderSubtitle": "Những hộp quà bí mật ấm áp — chạm bất kỳ hộp nào để mở nhé",
+  "starMessage": "Chúc bạn một mùa Giáng sinh 2026 thật rực rỡ, ấm áp và tràn đầy những điều dịu dàng nhất!",
+  "customAudio": {
+    "merry-christmas": "",
+    "jingle-bells": "",
+    "deck-the-halls": "",
+    "joy-to-the-world": ""
+  },
+  "gifts": [
+    {
+      "id": "box-01",
+      "label": "Hộp Quà Bí Mật #01",
+      "greeting": "Gửi người mở trúng hộp quà đỏ nhung,",
+      "subtitle": "Một chút ấm áp cho tối 24/12 thật dịu dàng",
+      "color": "#c92a3e",
+      "ribbon": "#ffe08a",
+      "art": "cocoa",
+      "photo": "",
+      "photoCaption": "Ấm áp như ly cacao nóng giữa đêm đông",
+      "wish": [
+        "Cảm ơn bạn vì suốt năm 2026 đã luôn cố gắng và đi qua thật nhiều ngày bận rộn một cách thật kiên cường.",
+        "Chúc bạn một mùa Giáng sinh bình yên, tối nay ngủ thật ngon, tạm gác hết deadline sang một bên và luôn cảm thấy mình được yêu thương nhé!"
+      ],
+      "voucher": {
+        "title": "01 Ly Cacao Nóng / Socola Đá Xay",
+        "detail": "Chụp lại phiếu này gửi cho Kienct.dev2001 để đổi ngay một ly ngọt ấm cực chill!",
+        "code": "NOEL-BOX01",
+        "expiry": "Không giới hạn thời gian"
+      },
+      "ps": "Nhớ mặc thêm áo ấm khi ra ngoài tối nay nha!",
+      "voiceUrl": ""
+    },
+    {
+      "id": "box-02",
+      "label": "Hộp Quà Bí Mật #02",
+      "greeting": "Gửi tới bạn — người chọn hộp xanh thông,",
+      "subtitle": "Gieo một điều ước bình an cho năm mới",
+      "color": "#1e6e4f",
+      "ribbon": "#ffd978",
+      "art": "cabin",
+      "photo": "",
+      "photoCaption": "Ánh đèn ấm giữa rừng thông tuyết trắng",
+      "wish": [
+        "Mong rằng những ngày cuối năm của bạn sẽ nhẹ nhàng như bông tuyết rơi, mọi chuyện dang dở đều sớm khép lại thật đẹp.",
+        "Chúc bạn sức khỏe dồi dào, công việc hanh thông và năm 2027 rực rỡ hơn mọi mong đợi!"
+      ],
+      "voucher": {
+        "title": "01 Ly Cà Phê Sữa Đá / Bạc Xỉu",
+        "detail": "Ít đường hay nhiều sữa cứ nhắn một câu là ship tận tay hoặc hẹn ra quán liền!",
+        "code": "NOEL-BOX02",
+        "expiry": "Dùng bất cứ lúc nào bạn cần tỉnh táo"
+      },
+      "ps": "Bạn đã làm rất tốt trong năm nay rồi đấy!",
+      "voiceUrl": ""
+    },
+    {
+      "id": "box-03",
+      "label": "Hộp Quà Bí Mật #03",
+      "greeting": "Chúc mừng bạn mở trúng hộp xanh đêm,",
+      "subtitle": "Chứa đầy ánh sao và tiếng cười giòn tan",
+      "color": "#234a8a",
+      "ribbon": "#ffe184",
+      "art": "snowforest",
+      "photo": "",
+      "photoCaption": "Bầu trời sao lấp lánh đêm Giáng sinh",
+      "wish": [
+        "Hộp quà này hơi nặng một chút vì gói trọn niềm vui và năng lượng tích cực dành riêng cho bạn.",
+        "Chúc bạn Giáng sinh vui hết nấc bên những người thương quý, năm mới bớt tăng ca, lương thưởng rủng rỉnh và ngày nào cũng có chuyện để cười!"
+      ],
+      "voucher": {
+        "title": "01 Ly Cà Phê Muối / Cà Phê Trứng",
+        "detail": "Một ly béo mịn thơm lừng cho buổi sáng nhiều năng lượng, chụp màn hình để nhận nhé!",
+        "code": "NOEL-BOX03",
+        "expiry": "Không bao giờ hết hạn"
+      },
+      "ps": "Nhớ ngủ sớm trước 12 giờ tối nha!",
+      "voiceUrl": ""
+    },
+    {
+      "id": "box-04",
+      "label": "Hộp Quà Bí Mật #04",
+      "greeting": "Một bất ngờ ngọt ngào dành cho bạn,",
+      "subtitle": "Mở ra là thấy hương bánh gừng thoang thoảng",
+      "color": "#d46a3c",
+      "ribbon": "#fff1c2",
+      "art": "fireplace",
+      "photo": "",
+      "photoCaption": "Góc lò sưởi ấm áp đêm 24/12",
+      "wish": [
+        "Chúc bạn một mùa Giáng sinh ngập tràn giai điệu đẹp, đồ ăn ngon và những cái ôm thật chặt.",
+        "Mong rằng năm mới sẽ mang đến cho bạn nhiều chuyến đi đáng nhớ, gặp toàn người tử tế và luôn giữ trái tim rộn ràng yêu đời!"
+      ],
+      "voucher": {
+        "title": "01 Ly Trà Đào Cam Sả / Trà Vải",
+        "detail": "Mát lạnh sảng khoái giải nhiệt deadline, cứ chọn quán quen rồi nhắn mình đặt ngay!",
+        "code": "NOEL-BOX04",
+        "expiry": "Dùng bất cứ lúc nào khát nước"
+      },
+      "ps": "Tự thưởng cho mình một món gì đó thật ngon hôm nay nhé!",
+      "voiceUrl": ""
+    },
+    {
+      "id": "box-05",
+      "label": "Hộp Quà Bí Mật #05",
+      "greeting": "Gửi người hữu duyên mở hộp hồng dâu,",
+      "subtitle": "Có một lời chúc nhỏ nhẹ và đầy yêu thương",
+      "color": "#c7446f",
+      "ribbon": "#ffe8a3",
+      "art": "lantern",
+      "photo": "",
+      "photoCaption": "Ánh đèn vàng dịu soi sáng mùa đông",
+      "wish": [
+        "Giáng sinh năm nay mong bạn sẽ dành thật nhiều sự dịu dàng cho chính mình — đọc cuốn sách mình thích, nghe bản nhạc mình mê và nghỉ ngơi thật trọn vẹn.",
+        "Chúc bạn luôn rạng rỡ, tự tin và mọi điều tốt đẹp nhất sẽ tự tìm đến gõ cửa!"
+      ],
+      "voucher": {
+        "title": "01 Ly Trà Sữa Trân Châu Đường Đen",
+        "detail": "Đường đá tùy chọn, thêm trân châu thoải mái — chụp phiếu gửi lại để nhận liền nha!",
+        "code": "NOEL-BOX05",
+        "expiry": "Hiệu lực trọn đời"
+      },
+      "ps": "Nụ cười của bạn làm mùa đông này ấm lên nhiều lắm!",
+      "voiceUrl": ""
+    },
+    {
+      "id": "box-06",
+      "label": "Hộp Quà Bí Mật #06",
+      "greeting": "Chào người bạn mở trúng hộp tím mận,",
+      "subtitle": "Gói ghém chút phép màu đêm Giáng sinh",
+      "color": "#7b2d69",
+      "ribbon": "#f9d678",
+      "art": "wreath",
+      "photo": "",
+      "photoCaption": "Vòng nguyệt quế và hương quế ngọt ngào",
+      "wish": [
+        "Nếu năm qua có đôi lúc mệt mỏi hay chênh vênh, mong đêm Giáng sinh này sẽ ôm lấy bạn thật dịu êm.",
+        "Chúc mọi điều lo âu tan biến hết, để lại trong tim bạn sự bình an, nhẹ nhõm và thật nhiều hy vọng mới!"
+      ],
+      "voucher": {
+        "title": "01 Ly Matcha Latte / Matcha Kem Cheese",
+        "detail": "Thơm dịu vị trà xanh Nhật Bản, uống nóng hay đá đều bao trọn gói!",
+        "code": "NOEL-BOX06",
+        "expiry": "Áp dụng mọi quán yêu thích"
+      },
+      "ps": "Đừng quên bạn luôn có những người sẵn sàng lắng nghe ở ngay đây.",
+      "voiceUrl": ""
+    },
+    {
+      "id": "box-07",
+      "label": "Hộp Quà Bí Mật #07",
+      "greeting": "Gửi tới chủ nhân hộp vàng mật ong,",
+      "subtitle": "Tỏa sáng lấp lánh như ánh đèn trên cây thông",
+      "color": "#d49b2a",
+      "ribbon": "#fff6dc",
+      "art": "lantern",
+      "photo": "",
+      "photoCaption": "Ánh sáng ấm dẫn lối những ngày đông",
+      "wish": [
+        "Bạn vừa bốc trúng hộp quà màu vàng may mắn nhất trên cây thông đêm nay!",
+        "Chúc bạn một mùa lễ hội rực rỡ niềm vui, tài lộc gõ cửa, làm gì cũng thuận buồm xuôi gió và ước gì được nấy trong năm 2027!"
+      ],
+      "voucher": {
+        "title": "01 Ly Đồ Uống Tự Chọn Size L + Full Topping",
+        "detail": "Đặc quyền hộp vàng may mắn: cà phê, trà sữa hay matcha món nào cũng chiều hết!",
+        "code": "NOEL-GOLD07",
+        "expiry": "Nhận bất cứ lúc nào bạn thích"
+      },
+      "ps": "Vía may mắn đang ở bên bạn rồi đó.",
+      "voiceUrl": ""
+    },
+    {
+      "id": "box-08",
+      "label": "Hộp Quà Bí Mật #08",
+      "greeting": "Gửi người mở hộp xanh ngọc lam,",
+      "subtitle": "Tươi mát, trong trẻo và thật nhiều năng lượng",
+      "color": "#1e7c7a",
+      "ribbon": "#ffe08c",
+      "art": "cabin",
+      "photo": "",
+      "photoCaption": "Bình yên bên ngôi nhà gỗ phủ tuyết",
+      "wish": [
+        "Chúc bạn một đêm Giáng sinh thật chill, xung quanh toàn là tiếng cười, ánh đèn vàng ấm và những câu chuyện vui không hồi kết.",
+        "Mong năm mới mở ra thật nhiều cánh cửa thú vị và những trải nghiệm khiến bạn tự hào!"
+      ],
+      "voucher": {
+        "title": "01 Ly Cold Brew / Americano Cam Sả",
+        "detail": "Ship tận bàn hoặc ngồi hóng gió chill cuối chiều đều sẵn sàng phục vụ!",
+        "code": "NOEL-BOX08",
+        "expiry": "Bất cứ khi nào bạn cần nạp pin"
+      },
+      "ps": "Giữ sức khỏe để còn đi thật nhiều nơi đẹp nữa nha!",
+      "voiceUrl": ""
+    },
+    {
+      "id": "box-09",
+      "label": "Hộp Quà Bí Mật #09",
+      "greeting": "Gửi bạn — người chọn hộp san hô ấm,",
+      "subtitle": "Đong đầy tiếng cười và những kỷ niệm đẹp",
+      "color": "#d95b5b",
+      "ribbon": "#fff0c4",
+      "art": "cocoa",
+      "photo": "",
+      "photoCaption": "Hương vị ngọt ấm của mùa lễ hội",
+      "wish": [
+        "Cảm ơn sự xuất hiện của bạn đã làm cho những ngày bình thường trở nên đáng nhớ hơn rất nhiều.",
+        "Chúc bạn Giáng sinh an lành, trái tim luôn ấm áp và mỗi sáng thức dậy đều thấy hào hứng với ngày mới!"
+      ],
+      "voucher": {
+        "title": "01 Ly Trà Dâu / Trà Ổi Hồng",
+        "detail": "Vị chua ngọt tươi mát cực dễ uống, chụp lại mã phiếu gửi mình order ngay nhé!",
+        "code": "NOEL-BOX09",
+        "expiry": "Dùng vào bất cứ ngày nào"
+      },
+      "ps": "Tối nay nhớ chụp thật nhiều ảnh đẹp nhé!",
+      "voiceUrl": ""
+    },
+    {
+      "id": "box-10",
+      "label": "Hộp Quà Bí Mật #10",
+      "greeting": "Chào bạn mở trúng hộp xanh coban,",
+      "subtitle": "Sâu lắng nhưng cực kỳ ấm áp bên trong",
+      "color": "#3755a8",
+      "ribbon": "#f8d474",
+      "art": "snowforest",
+      "photo": "",
+      "photoCaption": "Cây thông nhỏ tỏa sáng giữa đêm sao",
+      "wish": [
+        "Giữa nhịp sống vội vã cuối năm, mong hộp quà nhỏ này khiến bạn mỉm cười thêm một chút.",
+        "Chúc bạn và gia đình một mùa Giáng sinh thật bình an, khỏe mạnh, đủ đầy và ngập tràn hạnh phúc!"
+      ],
+      "voucher": {
+        "title": "01 Ly Trà Sữa Ô Long Nướng",
+        "detail": "Đậm vị trà, ít ngọt hay nhiều đá tùy ý — nhắn một tiếng là có nước ngay!",
+        "code": "NOEL-BOX10",
+        "expiry": "Không giới hạn"
+      },
+      "ps": "Mọi điều tuyệt vời vẫn đang chờ bạn ở phía trước!",
+      "voiceUrl": ""
+    },
+    {
+      "id": "box-11",
+      "label": "Hộp Quà Bí Mật #11",
+      "greeting": "Gửi người mở trúng hộp đỏ rượu vang,",
+      "subtitle": "Sang trọng, nồng ấm và đậm vị Giáng sinh",
+      "color": "#8f1d38",
+      "ribbon": "#fce092",
+      "art": "fireplace",
+      "photo": "",
+      "photoCaption": "Ngọn lửa nhỏ sưởi ấm đêm Noel",
+      "wish": [
+        "Chúc bạn một đêm Giáng sinh thật trọn vẹn bên gia đình, bạn bè hoặc đơn giản là tận hưởng khoảng thời gian tuyệt vời cho riêng mình.",
+        "Mong mọi ước nguyện thầm kín bạn gửi gắm tối nay đều sẽ sớm trở thành hiện thực!"
+      ],
+      "voucher": {
+        "title": "01 Ly Trà Sen Vàng / Trà Kem Sữa",
+        "detail": "Vị trà thanh nhẹ kèm lớp kem béo dịu, đổi quà cực nhanh chỉ cần gửi ảnh phiếu này.",
+        "code": "NOEL-BOX11",
+        "expiry": "Hết 2027 vẫn còn hạn"
+      },
+      "ps": "Chúc bạn luôn giữ được sự bình tĩnh và bản lĩnh tuyệt vời!",
+      "voiceUrl": ""
+    },
+    {
+      "id": "box-12",
+      "label": "Hộp Quà Bí Mật #12",
+      "greeting": "Gửi chủ nhân hộp quà kem ngọc trai,",
+      "subtitle": "Nhẹ nhàng, tinh khôi như bông tuyết đầu mùa",
+      "color": "#dfd1be",
+      "ribbon": "#c22b3e",
+      "art": "wreath",
+      "photo": "",
+      "photoCaption": "Sắc kem ấm và chiếc nơ đỏ Giáng sinh",
+      "wish": [
+        "Chiếc hộp màu kem thắt nơ đỏ này mang theo lời chúc bình an và những điều dịu dàng nhất.",
+        "Chúc bạn năm mới tâm trí thảnh thơi, gặp nhiều may mắn bất ngờ và luôn được bao quanh bởi những người thật lòng yêu quý bạn!"
+      ],
+      "voucher": {
+        "title": "01 Ly Caramel Macchiato / Latte Nóng",
+        "detail": "Một ly cà phê sữa thơm mịn cực hợp tiết trời se lạnh cuối năm!",
+        "code": "NOEL-BOX12",
+        "expiry": "Áp dụng bất cứ lúc nào"
+      },
+      "ps": "Merry Christmas 2026 — mong bạn luôn hạnh phúc!",
+      "voiceUrl": ""
+    },
+    {
+      "id": "box-13",
+      "label": "Hộp Quà Bí Mật #13",
+      "greeting": "Gửi người mở hộp xanh olive trầm,",
+      "subtitle": "Mộc mạc nhưng gói trọn chân tình",
+      "color": "#50783c",
+      "ribbon": "#ffe086",
+      "art": "cabin",
+      "photo": "",
+      "photoCaption": "Mùi thông tươi và hơi ấm mùa lễ hội",
+      "wish": [
+        "Cảm ơn vì đã đồng hành và mang lại thật nhiều kỷ niệm đáng quý trong năm vừa qua.",
+        "Chúc bạn mùa Giáng sinh an lành, công việc thăng hoa, tình cảm viên mãn và luôn giữ ngọn lửa nhiệt huyết trong tim!"
+      ],
+      "voucher": {
+        "title": "01 Ly Sinh Tố / Nước Ép Trái Cây Tươi",
+        "detail": "Bổ sung vitamin cực healthy — bơ, xoài, cam hay dưa hấu đều gọi thoải mái!",
+        "code": "NOEL-BOX13",
+        "expiry": "Không giới hạn thời gian"
+      },
+      "ps": "Giữ gìn sức khỏe thật tốt nhé bạn hiền!",
+      "voiceUrl": ""
+    },
+    {
+      "id": "box-14",
+      "label": "Hộp Quà Bí Mật #14",
+      "greeting": "Gửi bạn — người mở hộp tím oải hương,",
+      "subtitle": "Mơ mộng, lấp lánh và thật nhiều niềm vui",
+      "color": "#6f53a6",
+      "ribbon": "#ffe394",
+      "art": "snowforest",
+      "photo": "",
+      "photoCaption": "Đêm đông dịu êm dưới bầu trời sao",
+      "wish": [
+        "Chúc bạn một đêm 24/12 thật đáng nhớ, đầy ắp những bất ngờ dễ thương và những khoảnh khắc ấm lòng.",
+        "Mong rằng mỗi bước đi trong năm mới đều nhẹ nhàng, rực rỡ và dẫn bạn đến thật nhiều hạnh phúc!"
+      ],
+      "voucher": {
+        "title": "01 Ly Trà Hoa Quả Nhiệt Đới / Soda Ý",
+        "detail": "Tươi mát rực rỡ đúng không khí lễ hội, chụp phiếu gửi lại để mình mời ngay nhé!",
+        "code": "NOEL-BOX14",
+        "expiry": "Không hết hạn"
+      },
+      "ps": "Gửi tới bạn thật nhiều năng lượng ấm áp đêm Giáng sinh.",
+      "voiceUrl": ""
+    }
+  ]
+}
